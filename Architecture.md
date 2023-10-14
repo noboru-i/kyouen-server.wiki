@@ -1,12 +1,14 @@
 ## Infra
 
-Google Cloud Platform
+### Google Cloud Platform
 
 project id = my-android-server
 
-Google App Engine
+### Google App Engine
 https://cloud.google.com/appengine?hl=ja
+
 PythonからGolangに移行中
 
-Datastore
+### Datastore
+
 https://cloud.google.com/appengine/docs/standard/go111/datastore?hl=ja
