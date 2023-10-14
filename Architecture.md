@@ -1,6 +1,7 @@
 ## Infra
 
 Google Cloud Platform
+
 project id = my-android-server
 
 Google App Engine
